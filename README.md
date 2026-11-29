@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/RanjanChauhan08/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0126-word-ladder-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/RanjanChauhan08/LeetCode/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/RanjanChauhan08/LeetCode/tree/master/0151-reverse-words-in-a-string) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/RanjanChauhan08/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0130-surrounded-regions](https://github.com/RanjanChauhan08/LeetCode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/RanjanChauhan08/LeetCode/tree/master/0200-number-of-islands) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/RanjanChauhan08/LeetCode/tree/master/0329-longest-increasing-path-in-a-matrix) |
@@ -371,4 +373,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/RanjanChauhan08/LeetCode/tree/master/0332-reconstruct-itinerary) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/RanjanChauhan08/LeetCode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
