@@ -14,17 +14,25 @@ class Solution {
             int[]visited=new int[ans.length];
             queue.add(i);
             Set<Integer>set=new HashSet<>();
+            int val=quiet[i];
+            int miniAns=i;
             while(!queue.isEmpty()){
                 int node=queue.poll();
                 visited[node]=1;
                 set.add(node);
                 for(Integer newNode:adj.get(node)){
                     if(visited[newNode]==1)continue;
+                    int candidate=ans[newNode];
+                    if(ans[newNode]!=-1){
+                        if(val>quiet[candidate]){
+                            val=quiet[candidate];
+                            miniAns=candidate;
+                        }
+                        continue;
+                    }
                     queue.add(newNode);
                 }
             }
-            int val=quiet[i];
-            int miniAns=i;
             for(Integer j:set){
                 if(val>quiet[j]){
                     val=quiet[j];
