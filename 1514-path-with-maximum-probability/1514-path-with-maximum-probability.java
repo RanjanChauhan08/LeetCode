@@ -41,7 +41,7 @@ class Solution {
             }
 
             if (probability < prob[node]) continue;
-            
+
             prob[node]=probability;
 
             for (double[] next : adj.get(node)) {
