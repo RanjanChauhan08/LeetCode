@@ -299,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1462-course-schedule-iv](https://github.com/RanjanChauhan08/LeetCode/tree/master/1462-course-schedule-iv) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/RanjanChauhan08/LeetCode/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1514-path-with-maximum-probability](https://github.com/RanjanChauhan08/LeetCode/tree/master/1514-path-with-maximum-probability) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/RanjanChauhan08/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/RanjanChauhan08/LeetCode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2685-count-the-number-of-complete-components](https://github.com/RanjanChauhan08/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 ## Matrix
@@ -351,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/RanjanChauhan08/LeetCode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0797-all-paths-from-source-to-target](https://github.com/RanjanChauhan08/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
 | [0851-loud-and-rich](https://github.com/RanjanChauhan08/LeetCode/tree/master/0851-loud-and-rich) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/RanjanChauhan08/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Bidirectional Search
 |  |
 | ------- |
