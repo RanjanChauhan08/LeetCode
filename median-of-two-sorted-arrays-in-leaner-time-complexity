@@ -1,0 +1,51 @@
+class Solution {
+    public double findMedianSortedArrays(int[] nums1, int[] nums2) {
+        int size=nums1.length+nums2.length;
+        int s1=0;
+        int s2=0;
+        int cur=0;
+        int mid=(size-1)/2;
+        while(s1<nums1.length && s2<nums2.length){
+            if(cur==mid){
+                if(size%2==1){
+                    return Math.min(nums1[s1],nums2[s2]);
+                }
+                else{
+                    return ((double)nums1[s1]+nums2[s2])/2;
+                }
+            }
+            if(nums1[s1]>nums2[s2]){
+                s2++;
+            }
+            else{
+                s1++;
+            }
+            cur++;
+        }
+        while(s1<nums1.length){
+            if(cur==mid){
+                if(size%2==1){
+                    return nums1[s1];
+                }
+                else{
+                    return ((double)nums1[s1]+nums1[s1+1])/2;
+                }
+            }
+            cur++;
+            s1++;
+        }
+        while(s2<nums2.length){
+            if(cur==mid){
+                if(size%2==1){
+                    return nums2[s2];
+                }
+                else{
+                    return ((double)nums2[s2]+nums2[s2+1])/2;
+                }
+            }
+            cur++;
+            s2++;
+        }
+        return 0.0;
+    }
+}
