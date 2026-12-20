@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/RanjanChauhan08/LeetCode/tree/master/0016-3sum-closest) |
 | [0332-reconstruct-itinerary](https://github.com/RanjanChauhan08/LeetCode/tree/master/0332-reconstruct-itinerary) |
 | [0721-accounts-merge](https://github.com/RanjanChauhan08/LeetCode/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/RanjanChauhan08/LeetCode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/RanjanChauhan08/LeetCode/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/RanjanChauhan08/LeetCode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/RanjanChauhan08/LeetCode/tree/master/0027-remove-element) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/RanjanChauhan08/LeetCode/tree/master/0086-partition-list) |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/RanjanChauhan08/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/RanjanChauhan08/LeetCode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/RanjanChauhan08/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0016-3sum-closest](https://github.com/RanjanChauhan08/LeetCode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/RanjanChauhan08/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/RanjanChauhan08/LeetCode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/RanjanChauhan08/LeetCode/tree/master/0066-plus-one) |
