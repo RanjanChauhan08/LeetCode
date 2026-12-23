@@ -8,7 +8,7 @@ class Solution {
         int r=n;
         while(l<r){
             if(height[l]<=height[r]){
-                if(lm>height[l]){
+                if(lm>=height[l]){
                     total=total+(lm-height[l]);
                 }
                 else{
@@ -17,7 +17,7 @@ class Solution {
                 l++;
             }
             else{
-                if(rm>height[r]){
+                if(rm>=height[r]){
                     total=total+(rm-height[r]);
                 }
                 else{
