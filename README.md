@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/RanjanChauhan08/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/RanjanChauhan08/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0143-reorder-list](https://github.com/RanjanChauhan08/LeetCode/tree/master/0143-reorder-list) |
 | [0173-binary-search-tree-iterator](https://github.com/RanjanChauhan08/LeetCode/tree/master/0173-binary-search-tree-iterator) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/RanjanChauhan08/LeetCode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/RanjanChauhan08/LeetCode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/RanjanChauhan08/LeetCode/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/RanjanChauhan08/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/RanjanChauhan08/LeetCode/tree/master/0086-partition-list) |
 | [0143-reorder-list](https://github.com/RanjanChauhan08/LeetCode/tree/master/0143-reorder-list) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/RanjanChauhan08/LeetCode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/RanjanChauhan08/LeetCode/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/RanjanChauhan08/LeetCode/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/RanjanChauhan08/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/RanjanChauhan08/LeetCode/tree/master/0066-plus-one) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0130-surrounded-regions](https://github.com/RanjanChauhan08/LeetCode/tree/master/0130-surrounded-regions) |
@@ -262,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/RanjanChauhan08/LeetCode/tree/master/0042-trapping-rain-water) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/RanjanChauhan08/LeetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Binary Lifting
 |  |
@@ -280,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/RanjanChauhan08/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/RanjanChauhan08/LeetCode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0542-01-matrix](https://github.com/RanjanChauhan08/LeetCode/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/RanjanChauhan08/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
