@@ -1,0 +1,17 @@
+class Solution {
+    public void helper(int[]nums,int cur,int steps,int[]ans){
+        if(cur==nums.length-1){
+            ans[0]=Math.min(ans[0],steps);
+            return;
+        }
+        for(int i=1;i<=nums[cur];i++){
+            if(i+cur>=nums.length)break;
+            helper(nums,cur+i,steps+1,ans);
+        }
+    }
+    public int jump(int[] nums) {
+        int[]ans={10000000};
+        helper(nums,0,0,ans);
+        return ans[0];
+    }
+}
