@@ -248,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/RanjanChauhan08/LeetCode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/RanjanChauhan08/LeetCode/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/RanjanChauhan08/LeetCode/tree/master/0057-insert-interval) |
+| [0059-spiral-matrix-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/RanjanChauhan08/LeetCode/tree/master/0066-plus-one) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0130-surrounded-regions](https://github.com/RanjanChauhan08/LeetCode/tree/master/0130-surrounded-regions) |
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/RanjanChauhan08/LeetCode/tree/master/0036-valid-sudoku) |
+| [0059-spiral-matrix-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0130-surrounded-regions](https://github.com/RanjanChauhan08/LeetCode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/RanjanChauhan08/LeetCode/tree/master/0200-number-of-islands) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/RanjanChauhan08/LeetCode/tree/master/0329-longest-increasing-path-in-a-matrix) |
@@ -524,4 +526,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/RanjanChauhan08/LeetCode/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/RanjanChauhan08/LeetCode/tree/master/0055-jump-game) |
+## Simulation
+|  |
+| ------- |
+| [0059-spiral-matrix-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0059-spiral-matrix-ii) |
 <!---LeetCode Topics End-->
