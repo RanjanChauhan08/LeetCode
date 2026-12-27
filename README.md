@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/RanjanChauhan08/LeetCode/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/RanjanChauhan08/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/RanjanChauhan08/LeetCode/tree/master/0099-recover-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/RanjanChauhan08/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/RanjanChauhan08/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/RanjanChauhan08/LeetCode/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/RanjanChauhan08/LeetCode/tree/master/0079-word-search) |
 | [0126-word-ladder-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/RanjanChauhan08/LeetCode/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/RanjanChauhan08/LeetCode/tree/master/0151-reverse-words-in-a-string) |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/RanjanChauhan08/LeetCode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/RanjanChauhan08/LeetCode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/RanjanChauhan08/LeetCode/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/RanjanChauhan08/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0130-surrounded-regions](https://github.com/RanjanChauhan08/LeetCode/tree/master/0130-surrounded-regions) |
@@ -374,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/RanjanChauhan08/LeetCode/tree/master/0036-valid-sudoku) |
 | [0059-spiral-matrix-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0059-spiral-matrix-ii) |
+| [0079-word-search](https://github.com/RanjanChauhan08/LeetCode/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/RanjanChauhan08/LeetCode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/RanjanChauhan08/LeetCode/tree/master/0200-number-of-islands) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/RanjanChauhan08/LeetCode/tree/master/0329-longest-increasing-path-in-a-matrix) |
@@ -432,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0047-permutations-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/RanjanChauhan08/LeetCode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/RanjanChauhan08/LeetCode/tree/master/0079-word-search) |
 | [0126-word-ladder-ii](https://github.com/RanjanChauhan08/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0797-all-paths-from-source-to-target](https://github.com/RanjanChauhan08/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
 ## Heap (Priority Queue)
