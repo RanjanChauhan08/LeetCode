@@ -1,17 +1,19 @@
 class Solution {
     public int removeDuplicates(int[] nums) {
-        ArrayList<Integer>arr=new ArrayList<>();
-        for(Integer i:nums)arr.add(i);
-        for(int i=0;i<arr.size()-2;i++){
-            if(arr.get(i).equals(arr.get(i+2))){
-                arr.remove(i);
-                i--;
+        int left=0;
+        int right=0;
+        while(right<=nums.length-1){
+            int count=0;
+            int n=nums[right];
+            while(right<nums.length && nums[right]==n){
+                count++;
+                right++;
+            }
+            for(int i=0;i<Math.min(2,count);i++){
+                nums[left]=n;
+                left++;
             }
         }
-        int x=0;
-        for(Integer i:arr){
-            nums[x++]=i;
-        }
-        return x;
+        return left;
     }
 }
